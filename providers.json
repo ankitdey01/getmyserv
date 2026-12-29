@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Verma",
+    "category": "Plumbing",
+    "city": "Mumbai",
+    "rating": 4.9,
+    "reviews": 128,
+    "price": 350,
+    "services": "Tap repairs, drain cleaning and bathroom fittings"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "category": "Cleaning",
+    "city": "Bengaluru",
+    "rating": 4.8,
+    "reviews": 96,
+    "price": 500,
+    "services": "Deep cleaning for kitchens, bathrooms and full homes"
+  },
+  {
+    "id": 3,
+    "name": "Rajesh Kumar",
+    "category": "Electrical",
+    "city": "Delhi",
+    "rating": 4.9,
+    "reviews": 154,
+    "price": 300,
+    "services": "Fan installation, switchboard repairs and wiring"
+  },
+  {
+    "id": 4,
+    "name": "Vikram Singh",
+    "category": "Carpentry",
+    "city": "Pune",
+    "rating": 4.7,
+    "reviews": 82,
+    "price": 450,
+    "services": "Furniture assembly, cabinet repairs and custom shelving"
+  },
+  {
+    "id": 5,
+    "name": "Neha Patel",
+    "category": "Painting",
+    "city": "Mumbai",
+    "rating": 4.8,
+    "reviews": 113,
+    "price": 600,
+    "services": "Interior wall painting, touch-ups and accent walls"
+  },
+  {
+    "id": 6,
+    "name": "Karan Mehta",
+    "category": "AC Repair",
+    "city": "Hyderabad",
+    "rating": 4.9,
+    "reviews": 167,
+    "price": 550,
+    "services": "AC servicing, cooling diagnostics and filter cleaning"
+  },
+  {
+    "id": 7,
+    "name": "Sunil Das",
+    "category": "Plumbing",
+    "city": "Bengaluru",
+    "rating": 4.6,
+    "reviews": 74,
+    "price": 300,
+    "services": "Leak detection, pipe replacement and water tank repairs"
+  },
+  {
+    "id": 8,
+    "name": "Anita Rao",
+    "category": "Cleaning",
+    "city": "Hyderabad",
+    "rating": 4.9,
+    "reviews": 101,
+    "price": 450,
+    "services": "Sofa cleaning, carpet care and move-in cleaning"
+  },
+  {
+    "id": 9,
+    "name": "Rohan Gupta",
+    "category": "Electrical",
+    "city": "Pune",
+    "rating": 4.8,
+    "reviews": 89,
+    "price": 350,
+    "services": "Lighting, power sockets and home appliance connections"
+  },
+  {
+    "id": 10,
+    "name": "Manoj Yadav",
+    "category": "Painting",
+    "city": "Delhi",
+    "rating": 4.7,
+    "reviews": 63,
+    "price": 550,
+    "services": "Exterior painting, waterproofing and wood finishing"
+  }
+]

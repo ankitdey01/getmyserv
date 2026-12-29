@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "GetMyServ",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List service providers",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/providers"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const providers = pm.response.json();",
+              "",
+              "pm.test(\"Status is 200 OK\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Returns exactly 10 providers\", () => {",
+              "    pm.expect(providers).to.be.an(\"array\").with.lengthOf(10);",
+              "});",
+              "pm.test(\"Each provider has a name, category and city\", () => {",
+              "    for (const provider of providers) {",
+              "        pm.expect(provider).to.include.keys(\"name\", \"category\", \"city\");",
+              "    }",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
